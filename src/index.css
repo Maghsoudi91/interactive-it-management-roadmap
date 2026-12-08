@@ -35,8 +35,8 @@ html {
 
 body {
   font-family: var(--font-sans);
-  background: #030b1f;
-  color: #e2e8f0;
+  background: #060d1f;
+  color: #f1f5f9;
   -webkit-font-smoothing: antialiased;
   overflow-x: hidden;
 }
@@ -47,17 +47,15 @@ body {
 }
 
 .glass {
-  background: linear-gradient(135deg, rgba(30, 64, 175, 0.16), rgba(12, 30, 80, 0.32));
-  border: 1px solid rgba(96, 165, 250, 0.18);
-  backdrop-filter: blur(14px);
-  -webkit-backdrop-filter: blur(14px);
+  background: #0d1930;
+  border: 1px solid rgba(148, 163, 184, 0.22);
+  box-shadow: 0 8px 24px -8px rgba(2, 6, 23, 0.65);
 }
 
 .glass-strong {
-  background: linear-gradient(160deg, rgba(23, 51, 128, 0.55), rgba(6, 20, 51, 0.85));
-  border: 1px solid rgba(96, 165, 250, 0.28);
-  backdrop-filter: blur(20px);
-  -webkit-backdrop-filter: blur(20px);
+  background: #091326;
+  border: 1px solid rgba(148, 163, 184, 0.28);
+  box-shadow: 0 16px 40px -10px rgba(2, 6, 23, 0.85);
 }
 
 .text-gradient {

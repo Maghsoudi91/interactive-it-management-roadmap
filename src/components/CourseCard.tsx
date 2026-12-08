@@ -50,10 +50,10 @@ export default function CourseCard({ course, reviewed, onToggle, onOpen }: Props
         </div>
       </div>
       <h4 className="text-base font-extrabold leading-7 text-white">{course.fa}</h4>
-      <p className="ltr mt-0.5 text-right text-[11px] text-blue-300/70" dir="ltr">
+      <p className="ltr mt-0.5 text-right text-[11px] text-sky-300/90" dir="ltr">
         {course.en}
       </p>
-      <p className="mt-3 line-clamp-3 flex-1 text-sm leading-7 text-blue-100/70">{course.summary}</p>
+      <p className="mt-3 line-clamp-3 flex-1 text-sm leading-7 text-slate-200">{course.summary}</p>
 
       <div className="mt-4 flex flex-wrap gap-1.5">
         {course.terms.slice(0, 3).map((t) => (
@@ -64,10 +64,10 @@ export default function CourseCard({ course, reviewed, onToggle, onOpen }: Props
         {course.terms.length > 3 && <span className="rounded-md px-1 text-[10px] text-blue-300/60">+{course.terms.length - 3}</span>}
       </div>
 
-      <div className="mt-4 flex items-center justify-between border-t border-white/5 pt-3">
-        <span className="text-xs text-blue-200/60">{course.resources.length} منبع مرجع</span>
+      <div className="mt-4 flex items-center justify-between border-t border-white/10 pt-3">
+        <span className="text-xs text-slate-300">{course.resources.length} منبع مرجع</span>
         <label
-          className="flex cursor-pointer select-none items-center gap-2 text-xs text-blue-100/80"
+          className="flex cursor-pointer select-none items-center gap-2 text-xs text-slate-100"
           onClick={(e) => e.stopPropagation()}
         >
           <input type="checkbox" className="peer sr-only" checked={reviewed} onChange={() => onToggle(course.id)} />

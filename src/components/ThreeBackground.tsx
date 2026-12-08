@@ -81,7 +81,7 @@ export default function ThreeBackground() {
           if (d > 0.5) discard;
           float glow = smoothstep(0.5, 0.0, d);
           vec3 col = mix(uColorA, uColorB, vMix);
-          gl_FragColor = vec4(col, glow * glow * vAlpha * 0.9);
+          gl_FragColor = vec4(col, glow * glow * vAlpha * 0.42);
         }
       `,
     });
@@ -98,7 +98,7 @@ export default function ThreeBackground() {
     const lMat = new THREE.LineBasicMaterial({
       vertexColors: true,
       transparent: true,
-      opacity: 0.55,
+      opacity: 0.2,
       blending: THREE.AdditiveBlending,
       depthWrite: false,
     });
